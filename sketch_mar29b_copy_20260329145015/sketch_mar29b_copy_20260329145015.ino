@@ -33,7 +33,7 @@ void loop() {
   int right = digitalRead(s1);
   int left = digitalRead(s2);
   
-  //If one sensor is detecting the line change act
+  //If one sensor is detecting the line
   if (right == 0 && left == 0) {
     move();
   } else if (right == 1 && left == 0) {
@@ -46,8 +46,7 @@ void loop() {
   
 }
 
-//movement for easy reading :D
-
+//movements BD
 void move() {
   digitalWrite(led1, HIGH);
   digitalWrite(led2, LOW);
